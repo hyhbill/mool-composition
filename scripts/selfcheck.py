@@ -41,7 +41,8 @@ for rel in manifest.get('screenshots', []) + ([manifest['demo_video']] if manife
         errors.append('Missing media: ' + rel)
 team = manifest['team']
 for field in ['name', 'organization', 'members', 'advisor']:
-    if not team.get(field):
+    if not team.get(field) or any(word in json.dumps(team[field], ensure_ascii=False)
+                                  for word in ['待填写', '拟用名']):
         pending.append('Team information: ' + field)
 if not manifest.get('screenshots'):
     pending.append('Real experiment screenshots have not been provided')

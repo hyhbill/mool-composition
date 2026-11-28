@@ -1,13 +1,17 @@
 {
   "schema_version": "1.0",
-  "work_name": "Fe–EDTA 人工辅助梯度滴定系统",
+  "work_name": "智滴寻终——Fe–EDTA 梯度滴定与图像辅助判读系统",
   "work_name_en": "Mool Composition: Human-assisted Fe–EDTA Gradient Titration",
   "slogan": "分组配液、人工确认、图像辅助复核，记录每一管的视觉变色区间",
   "team": {
-    "name": "",
-    "organization": "",
-    "members": [],
-    "advisor": ""
+    "name": "智滴寻终队（拟用名）",
+    "organization": "待填写实际参赛学校",
+    "members": [
+      {"name": "待填写", "role": "建议分工：实验设计、试剂配制与终点参照验证"},
+      {"name": "待填写", "role": "建议分工：WorkBuddy专家、MCP与设备控制"},
+      {"name": "待填写", "role": "建议分工：图像采集、ResNet18复核与材料整理"}
+    ],
+    "advisor": "待填写实际指导老师"
   },
   "summary": "以MLabs工作站完成十管等量Fe与梯度EDTA配液，在洗针后等待人工添加指示剂，结合既有ResNet18与人工复核判断视觉变色区间。WorkBuddy专家协调实验，Python MCP提供规划、软件演练与图片分析，分阶段CLI负责实体执行。",
   "category": "分析化学",
