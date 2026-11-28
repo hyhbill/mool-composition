@@ -1,0 +1,139 @@
+{
+  "hardware_opened": false,
+  "camera_opened": false,
+  "scope": "software only; temporary mock batch; no real operator confirmation",
+  "python": "3.10.11",
+  "dependencies": {
+    "fastmcp": "4.1.0",
+    "mcp": "2.3.0",
+    "pyserial": "3.5"
+  },
+  "unit_tests": [
+    "----------------------------------------------------------------------",
+    "Ran 61 tests in 0.677s",
+    "",
+    "OK"
+  ],
+  "stage_mock": {
+    "fe_status": "paused_for_operator",
+    "before_confirmation": "refused",
+    "edta_status": "complete",
+    "repeated_edta": "refused",
+    "fe_groups": {
+      "sample": [
+        {
+          "slots": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "aspirate_ml": 5.0,
+          "dispense_ml": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "slots": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "aspirate_ml": 5.0,
+          "dispense_ml": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "edta_groups": {
+      "edta": [
+        {
+          "slots": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "aspirate_ml": 4.0,
+          "dispense_ml": [
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ]
+        },
+        {
+          "slots": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "aspirate_ml": 5.0,
+          "dispense_ml": [
+            1.1,
+            1.2,
+            1.3,
+            1.4
+          ]
+        },
+        {
+          "slots": [
+            10
+          ],
+          "aspirate_ml": 1.5,
+          "dispense_ml": [
+            1.5
+          ]
+        }
+      ]
+    },
+    "final_audit": {
+      "ok": true,
+      "problems": [],
+      "checks": {
+        "sample_transfers": 0,
+        "edta_transfers": 10,
+        "checkpoint": false,
+        "rinse": false,
+        "mix_cycles": 3,
+        "completed": true,
+        "aborted": false,
+        "repeat_warnings": []
+      }
+    }
+  },
+  "mcp": {
+    "tools": [
+      "gradient_assess_reviews",
+      "gradient_classify_images",
+      "gradient_create_plan",
+      "gradient_get_setup",
+      "gradient_mock_plan"
+    ],
+    "transport": "stdio",
+    "planning": "passed",
+    "mock": "passed",
+    "no_reviews_no_refinement": "passed",
+    "model_inference": "separate optional check"
+  },
+  "baseline_model": {
+    "included": true,
+    "sha256": "1a5573822df6b77ff68e029e609663ea985d30989a8a01caa8cc47affe649cf7"
+  },
+  "status": "passed"
+}

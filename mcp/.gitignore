@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.pyc
+port_locks/
+handoff*/
+batch_runs/
+workbuddy_runs/
+connection_checks/
+positioning_checks/
+test_tmp/*
+!test_tmp/.gitkeep

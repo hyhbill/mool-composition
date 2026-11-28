@@ -1,0 +1,8 @@
+pyserial
+PySide6
+numpy<2
+matplotlib
+scipy
+pandas
+openpyxl
+fastmcp

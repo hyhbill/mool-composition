@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "work_name": "Fe–EDTA 人工辅助梯度滴定系统",
+  "work_name_en": "Mool Composition: Human-assisted Fe–EDTA Gradient Titration",
+  "slogan": "分组配液、人工确认、图像辅助复核，记录每一管的视觉变色区间",
+  "team": {
+    "name": "",
+    "organization": "",
+    "members": [],
+    "advisor": ""
+  },
+  "summary": "以MLabs工作站完成十管等量Fe与梯度EDTA配液，在洗针后等待人工添加指示剂，结合既有ResNet18与人工复核判断视觉变色区间。WorkBuddy专家协调实验，Python MCP提供规划、软件演练与图片分析，分阶段CLI负责实体执行。",
+  "category": "分析化学",
+  "tags": [
+    "chem-challenge",
+    "梯度滴定",
+    "实验自动化",
+    "ResNet18"
+  ],
+  "agent": {
+    "name": "mool-fe-edta",
+    "type": "agent",
+    "entry": "agent/.codebuddy-plugin/plugin.json"
+  },
+  "mcp": {
+    "name": "fe-edta-gradient",
+    "entry": "mcp/src/server.py",
+    "language": "python",
+    "tools_count": 5,
+    "entry_command": "python mcp/src/server.py"
+  },
+  "cover": "assets/cover.svg",
+  "screenshots": [],
+  "demo_video": "",
+  "license": "See LICENSE and NOTICE.md",
+  "submit_tag": "submit-v1.0",
+  "submission_status": {
+    "team_metadata": "awaiting user details",
+    "real_experiment_screenshots_video": "not supplied",
+    "hardware_validation": "not performed during repository preparation"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "example_only": false,
+  "layout_verified": false,
+  "calibration_verified": false,
+  "chemistry_verified": false,
+  "port": "COM8",
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sample_ml": 1.0,
+  "working_capacity_ml": 3.0,
+  "edta_mol_l": 0.01,
+  "target_width_ml": 0.02,
+  "mix_cycles": 3,
+  "settle_seconds": 10.0,
+  "command_timeout_seconds": 60.0,
+  "sources": {
+    "sample": [
+      0,
+      8,
+      5
+    ],
+    "edta": [
+      1,
+      8,
+      5
+    ]
+  },
+  "calibration": {
+    "sample": {
+      "gain": 1.0,
+      "offset_ml": 0.0,
+      "command_step_ml": 0.01,
+      "min_command_ml": 0.1,
+      "max_command_ml": 3.0,
+      "u_ml": 0.01
+    },
+    "edta": {
+      "gain": 1.0,
+      "offset_ml": 0.0,
+      "command_step_ml": 0.01,
+      "min_command_ml": 0.1,
+      "max_command_ml": 3.0,
+      "u_ml": 0.01
+    }
+  },
+  "volume_mode": "no_diluent",
+  "tube_positions": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10
+  },
+  "source_column_y": 8,
+  "source_column_note": "用户指定软件坐标Y=8。",
+  "edta_doses_ml": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5
+  ],
+  "position_camera": false,
+  "create_review_template": false,
+  "require_distinct_doses": true,
+  "transfer_actions": {
+    "sample": "添加",
+    "edta": "添加"
+  },
+  "transfer_order": "per_reagent",
+  "aspiration_group_size": 4,
+  "aspiration_group_sizes": {
+    "sample": 5,
+    "edta": 10
+  },
+  "aspiration_group_limits_ml": {
+    "edta": 5.0
+  },
+  "syringe_capacity_ml": 5.0,
+  "rinse_after_sample": {
+    "method": "syringe",
+    "source": [
+      2,
+      8,
+      5
+    ],
+    "volume_ml": 5.0,
+    "cycles": 3,
+    "waste_address": 1,
+    "waste_z": 1
+  },
+  "clear_before_transfer": false,
+  "dispensing_protocol_verified": false,
+  "dispensing_protocol_note": "用户确认软件1号对应机架实物15号。本轮按相邻位置顺序推定软件1到10对应实物15到6，其余位置需现场核对。重启后GRIP身份握手已恢复，十管定位及实际出液仍待验证。",
+  "checkpoint": null,
+  "manual_checkpoint": {
+    "name": "indicator",
+    "instruction": "设备已归位停止。请给 10 支反应管各加入等量磺基水杨酸指示剂并混匀；本暂停环节不加酸。",
+    "confirmation_phrase": "10 管的指示剂已加完，确认加 EDTA",
+    "acid_added": false
+  },
+  "submission_note": "提交副本保留实验参数，现场验证标记重置为false；不能据此认定新安装已完成标定。原运行目录未修改。"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "tool": "gradient_classify_images",
+  "transport": "stdio",
+  "input": "one synthetic RGB image, not experimental data",
+  "separate_vision_python": true,
+  "hardware_opened": false,
+  "camera_opened": false,
+  "interpretation": "Tests environment path overrides and inference plumbing only; not model accuracy."
+}

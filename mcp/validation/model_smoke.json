@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "check": "checkpoint loads and accepts one synthetic image; not an accuracy test",
+  "python": "3.14.3",
+  "dependencies": {
+    "torch": "2.13.0",
+    "torchvision": "0.28.0",
+    "Pillow": "12.3.0",
+    "opencv-python": "5.0.0.93"
+  },
+  "class_names": [
+    "0_before",
+    "1_near_end",
+    "2_after"
+  ],
+  "camera_opened": false
+}

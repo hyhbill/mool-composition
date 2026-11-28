@@ -1,0 +1,10 @@
+[project]
+name = "mool-composition-mcp"
+version = "1.0.0"
+description = "Fe-EDTA gradient planning and human-reviewed image analysis via MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["fastmcp==4.1.0", "mcp==2.3.0", "pyserial==3.5"]
+
+# 本项目以仓库内脚本运行；按requirements.txt安装依赖。
+# 不提供pip install .分发包，运行目录同时保存计划与阶段状态。

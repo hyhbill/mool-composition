@@ -1,0 +1,59 @@
+# Fe–EDTA 人工辅助梯度滴定系统
+
+![项目示意封面](assets/cover.svg)
+
+面向智能化学实验挑战赛的WorkBuddy专家与Python MCP项目。用工作站向10支试管分组加入等量Fe试液和梯度EDTA，洗针后暂停等待人工添加指示剂，再用既有ResNet18辅助人工判断视觉变色区间。
+
+本仓库是本项目自身实现。赛事[示例仓库](https://gitee.com/fingoq/llmcw-example)仅用于了解目录和展示方式，没有复制其参赛内容或实验结果。
+
+## 作品组成
+
+| 目录 | 内容 |
+|---|---|
+| `agent/` | WorkBuddy专用专家、流程技能、插件元数据 |
+| `mcp/` | 5个规划分析MCP工具、分阶段实体控制程序、测试与原模型 |
+| `docs/PROJECT.md` | 化学实验问题、方案、特点和能力边界 |
+| `docs/CONFIG.md` | 环境安装、WorkBuddy配置、无硬件复现与实体入口 |
+| `assets/` | 本项目原创流程示意图，不作为实验照片 |
+| `manifest.json` | 作品展示清单、团队资料与提交版本标签 |
+| `scripts/` | 仓库自检和专家ZIP打包 |
+
+## 无硬件复现
+
+Windows PowerShell，进入仓库根目录：
+
+```powershell
+py -3.10 -m venv mcp/.venv
+& ./mcp/.venv/Scripts/python.exe -m pip install -r mcp/requirements.txt
+& ./mcp/.venv/Scripts/python.exe mcp/verify_submission.py
+& ./mcp/.venv/Scripts/python.exe scripts/selfcheck.py
+& ./mcp/.venv/Scripts/python.exe scripts/package_expert.py
+```
+
+`verify_submission.py`在临时目录运行61项测试、完整两阶段mock及MCP stdio交互，不打开串口或相机。已有验证记录位于 `mcp/validation/`，软件验证不能证明实体配液精度。纯结构自检只需标准库。
+
+## 最新实验流程
+
+Fe每管1mL，分两次各吸5mL，分别供1～5与6～10管；随后用水洗针3次，每次5mL。设备归位停止，等待人工向各管加入等量磺基水杨酸指示剂，本暂停环节不加酸。
+
+本轮操作者明确回复“10 管的指示剂已加完，确认加 EDTA”后，才继续EDTA阶段。1～10管EDTA依次0.6～1.5mL，步长0.1mL；分三次吸4.0、5.0、1.5mL，每管一次排液。混匀3次、静置10秒后，由人移动相机逐管采集。
+
+## MCP工具
+
+| 工具 | 功能 |
+|---|---|
+| `gradient_get_setup` | 查看配置和模型环境 |
+| `gradient_create_plan` | 生成体积和管位计划 |
+| `gradient_mock_plan` | 模拟命令序列 |
+| `gradient_classify_images` | 用原ResNet18分析已裁剪单管图片 |
+| `gradient_assess_reviews` | 根据真实人工复核建议缩小视觉区间 |
+
+这些MCP工具不直接控制机器。完整实体流程由WorkBuddy调用 `mcp/batch.py` 的分阶段CLI执行；不能把一次mock完成称为真实加液完成。未来细化梯度是待人工审核的新实验方案，不自动追加试剂。
+
+## 证据与限制
+
+原模型权重随仓库保存，未训练新模型。已完成软件测试、stdio测试和合成图片推理检查；尚未提供本次比赛场景的独立准确率数据。手工指示剂体积需额外计入容量，实际酸度和计量终点由实验验证。
+
+仓库准备不触发真实实验。提交副本的现场验证标记为false，运行前需按真实装置核对。作品名称、队伍资料及实拍演示材料的补充状态见 `manifest.json` 和 [提交核对](docs/SUBMISSION.md)。
+
+来源和授权说明见 [NOTICE.md](NOTICE.md)。厂家基础代码位于 `mcp/vendor/`，不作为本项目原创功能申报。

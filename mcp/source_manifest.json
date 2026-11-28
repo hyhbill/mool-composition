@@ -1,0 +1,206 @@
+[
+  {
+    "file": "mool-composition-mcp/batch.py",
+    "source_group": "current_workstation_project",
+    "source_name": "batch.py",
+    "source_sha256": "b6018c2b78adb361465fc1e00043453ed422e6629f9e0e1f8dbdcc6f05e93ae4"
+  },
+  {
+    "file": "mool-composition-mcp/controller.py",
+    "source_group": "current_workstation_project",
+    "source_name": "controller.py",
+    "source_sha256": "369534d80601a57076a8396b67f9ca1befcbcdd3f0958be8dfedc96cbf9d5d11"
+  },
+  {
+    "file": "mool-composition-mcp/gradient.py",
+    "source_group": "current_workstation_project",
+    "source_name": "gradient.py",
+    "source_sha256": "7992329a912de13a033c8a03f876e24c7d0750ae4bd5369f7b5b56174edda7a8"
+  },
+  {
+    "file": "mool-composition-mcp/mcp_gradient.py",
+    "source_group": "current_workstation_project",
+    "source_name": "mcp_gradient.py",
+    "source_sha256": "2cb9806a7238da88529d146f379ff4d5ced9919abced18b8b44d9d360f8a3615"
+  },
+  {
+    "file": "mool-composition-mcp/runtime_support.py",
+    "source_group": "current_workstation_project",
+    "source_name": "runtime_support.py",
+    "source_sha256": "dea92bc3f4dd8e473a5013bde0b260aae59d83feaffdbe3cf8f9f273199da2ea"
+  },
+  {
+    "file": "mool-composition-mcp/workbuddy_image_worker.py",
+    "source_group": "current_workstation_project",
+    "source_name": "workbuddy_image_worker.py",
+    "source_sha256": "0b504bd9d2660bdb2fd76f477d21b6ba968d8289ad84dd267be37a4379252bd1"
+  },
+  {
+    "file": "mool-composition-mcp/shutdown_rinse.py",
+    "source_group": "current_workstation_project",
+    "source_name": "shutdown_rinse.py",
+    "source_sha256": "dd871690d7035f70fd25863ba8b35dc6a3e2fad922c2c6e9495f60b9414e015d"
+  },
+  {
+    "file": "mool-composition-mcp/check_connection.py",
+    "source_group": "current_workstation_project",
+    "source_name": "check_connection.py",
+    "source_sha256": "bbc3542d5f32ce81a3c814b6046547753de776a9b592c1a8dd793c534dc9dc5c"
+  },
+  {
+    "file": "mool-composition-mcp/initialization_check.py",
+    "source_group": "current_workstation_project",
+    "source_name": "initialization_check.py",
+    "source_sha256": "6a9f1df3af3e5de4fb4dec9d752a38a63ebcbd30709edbd7b7121059511a3b68"
+  },
+  {
+    "file": "mool-composition-mcp/positioning_check.py",
+    "source_group": "current_workstation_project",
+    "source_name": "positioning_check.py",
+    "source_sha256": "1aabe36a6e0bcec88b3b5068076cddf552e6b4747ec597058933b75b2d4dd5e2"
+  },
+  {
+    "file": "mool-composition-mcp/positioning_batch.py",
+    "source_group": "current_workstation_project",
+    "source_name": "positioning_batch.py",
+    "source_sha256": "2e9d1989b56cffcc5666e3ca8dbef8489eae7bd4275536bb5de1ef9a8316025e"
+  },
+  {
+    "file": "mool-composition-mcp/config.example.json",
+    "source_group": "current_workstation_project",
+    "source_name": "config.example.json",
+    "source_sha256": "10d22affa99ba0f8cf5fef43572139fecfc0f3b3b192c5e0437698f595dcd8ad"
+  },
+  {
+    "file": "mool-composition-mcp/config.ten_tubes.json",
+    "source_group": "current_workstation_project",
+    "source_name": "config.ten_tubes.json",
+    "source_sha256": "e479ef3afdfb45b1ea527cfed77c335bed73d500ba1dbe6e474f0fa9a8f3eeaf"
+  },
+  {
+    "file": "mool-composition-mcp/test_batch.py",
+    "source_group": "current_workstation_project",
+    "source_name": "test_batch.py",
+    "source_sha256": "bb09bbd16e6681e97309bc76f31cfdd212372f3323ae5fba6c47e9b8d0dfc3c2"
+  },
+  {
+    "file": "mool-composition-mcp/test_gradient.py",
+    "source_group": "current_workstation_project",
+    "source_name": "test_gradient.py",
+    "source_sha256": "59c41d7cd987f7181288d35c4f61b075c3f5b24083e37df11c5ffc68673ac4a9"
+  },
+  {
+    "file": "mool-composition-mcp/test_positioning.py",
+    "source_group": "current_workstation_project",
+    "source_name": "test_positioning.py",
+    "source_sha256": "257862af1b4b126a5e3239f1b51bf14b5f840fa87b8e8e9ec5da06345dcba279"
+  },
+  {
+    "file": "mool-composition-mcp/test_workbuddy.py",
+    "source_group": "current_workstation_project",
+    "source_name": "test_workbuddy.py",
+    "source_sha256": "89693da57196848a48a779df4f015d8faf56aff512feaceb7d954493605e50d6"
+  },
+  {
+    "file": "mool-composition-mcp/vision.py",
+    "source_group": "competition_vision_project",
+    "source_name": "vision.py",
+    "source_sha256": "efcaf95ad1107c6d80f73ca727ca0770be585214aac3edf0b724f55e5e69a1ae"
+  },
+  {
+    "file": "mool-composition-mcp/vision_manual.py",
+    "source_group": "competition_vision_project",
+    "source_name": "vision_manual.py",
+    "source_sha256": "ff28385d57218f9e2690d12347c1059ac0a5159ea4bf0842185594360c8cf150"
+  },
+  {
+    "file": "mool-composition-mcp/prepare_dataset.py",
+    "source_group": "competition_vision_project",
+    "source_name": "prepare_dataset.py",
+    "source_sha256": "e4afbb1b76e10cc361b46455fbfc626e60c2d199b80073ce670013ca92122f2a"
+  },
+  {
+    "file": "mool-composition-mcp/train_resnet18.py",
+    "source_group": "competition_vision_project",
+    "source_name": "train_resnet18.py",
+    "source_sha256": "f538408c94b299ec2a464d67d84f46fcd65802c5ddfde5ced21d72261b85dee5"
+  },
+  {
+    "file": "mool-composition-mcp/models/baseline/fe_resnet18_v2.pth",
+    "source_group": "existing_baseline_model",
+    "source_name": "fe_resnet18_v2.pth",
+    "source_sha256": "1a5573822df6b77ff68e029e609663ea985d30989a8a01caa8cc47affe649cf7"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/mcp_MCEW.py",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "mcp_MCEW.py",
+    "source_sha256": "39897b93abbe8816fd0bcaf114658912e3d9959522626a64f7fc76575f9b9f73"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/connection_preflight.py",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "connection_preflight.py",
+    "source_sha256": "1341c7da64cf1f2fc86f4fb462c08be7242bdfb3b1161db2c13723e689a58522"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/requirements.txt",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "requirements.txt",
+    "source_sha256": "5fbcdb013061c43371379e8a9502442f7c0fd74d22e5703834ca4c372d85e89f"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/README.md",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "README.md",
+    "source_sha256": "5d834e59ec6243f9b495751828a7b0afd91f855b88821fca5b7e22149e7bfa0f"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/配置完整指南.md",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "配置完整指南.md",
+    "source_sha256": "ebea02d481c790eea043329234ceca4e77f32c78658999279ae2845a5171c3c6"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/drug_data.xlsx",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "drug_data.xlsx",
+    "source_sha256": "247bc601b5dfd0129f7ed480b711152e18d07c7468f8f6b8594967035bf8f4f7"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/devices/LLM_2.py",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "LLM_2.py",
+    "source_sha256": "93bb32af8e9e7a2e482275e5459bcc3337a05809b8f65d05a9adfa11b15ef541"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/devices/Find_COM.py",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "Find_COM.py",
+    "source_sha256": "12a00d4d24fbfcefafc379804d911eb5a641fd734d0a912dc4a44afae1674ec6"
+  },
+  {
+    "file": "mool-composition-mcp/vendor/mlabs_mcp/devices/__init__.py",
+    "source_group": "installed_vendor_based_project",
+    "source_name": "__init__.py",
+    "source_sha256": "cb08b66ba2c59508ab170eac2dbdf16e259d7f8681bfd5a639ed00e39fcc6cf7"
+  },
+  {
+    "file": "mool-fe-edta/avatars/expert.png",
+    "source_group": "vendor_expert_avatar",
+    "source_name": "expert.png",
+    "source_sha256": "5e8f7d2e9d3e9dda4788e8f39343100db8a0e51f2643c736fe3fbd6114b9c62d"
+  },
+  {
+    "file": "mool-composition-mcp/configure_workbuddy.py",
+    "source_group": "submission_helpers",
+    "source_name": "configure_workbuddy.py",
+    "source_sha256": "72d50fdef8e844343b15a9a162b2435b1b19ab671801ea4b8bd4b2bc070f0352"
+  },
+  {
+    "file": "mool-composition-mcp/verify_submission.py",
+    "source_group": "submission_helpers",
+    "source_name": "verify_submission.py",
+    "source_sha256": "fd32db92849e455bdfdd2816edbc061194f4d81a4de196cfbae1ba849163ebc0"
+  }
+]

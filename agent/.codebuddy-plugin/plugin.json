@@ -1,0 +1,60 @@
+{
+  "name": "mool-fe-edta",
+  "version": "1.0.0",
+  "description": "Fe–EDTA ten-tube gradient titration, staged execution and human-reviewed ResNet18 analysis.",
+  "agents": [
+    "./agents/mool-fe-edta.md"
+  ],
+  "skills": [
+    "./skills/mool-fe-edta-workflow"
+  ],
+  "expertType": "agent",
+  "agentName": "mool-fe-edta",
+  "displayName": {
+    "zh": "Fe–EDTA 梯度滴定助手",
+    "en": "Fe–EDTA Gradient Assistant"
+  },
+  "profession": {
+    "zh": "梯度滴定与图像辅助判读",
+    "en": "Gradient titration and image-assisted review"
+  },
+  "displayDescription": {
+    "zh": "面向铁与EDTA十管梯度滴定，分组取液并在洗针后等待人工加指示剂，结合原有图像模型辅助复核。",
+    "en": "Plan ten tubes, execute staged batches, pause for indicator addition, and review ResNet18 suggestions."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "展示当前十管加液量和吸液分组。",
+    "en": "Show current doses and aspiration groups."
+  },
+  "plugin": "mool-fe-edta",
+  "tags": [
+    {
+      "zh": "梯度滴定",
+      "en": "Gradient Titration"
+    },
+    {
+      "zh": "实验自动化",
+      "en": "Lab Automation"
+    },
+    {
+      "zh": "图像辅助判读",
+      "en": "Image-assisted Review"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "展示当前十管加液量和吸液分组。",
+      "en": "Show current doses and aspiration groups."
+    },
+    {
+      "zh": "用mock模式走完两个阶段并检查人工暂停。",
+      "en": "Simulate both stages and check the operator checkpoint."
+    },
+    {
+      "zh": "用原ResNet18模型辅助分析本轮图像。",
+      "en": "Analyze this batch using the existing ResNet18."
+    }
+  ]
+}
