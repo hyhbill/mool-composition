@@ -1,0 +1,34 @@
+[
+  {
+    "attachment_index": 1,
+    "file": "experiment-01-color-gradient.jpg",
+    "sha256": "93ec82a34279456a3d27a8ad5ae84d047255cf00cff5393c10eebd14380b6d35",
+    "supplied_date": "2026-11-28",
+    "source": "参赛者提供的实拍原图",
+    "edited": false
+  },
+  {
+    "attachment_index": 2,
+    "file": "experiment-02-workstation.jpg",
+    "sha256": "f9f9ee5cd4be70a7e1c7fecf95544116af94d81e4295e817e1df4eac24a8b34f",
+    "supplied_date": "2026-11-28",
+    "source": "参赛者提供的实拍原图",
+    "edited": false
+  },
+  {
+    "attachment_index": 3,
+    "file": "experiment-03-roi-capture.jpg",
+    "sha256": "1130c306fb769fd95de8a522a600307ade75f2e282920f0d37374fb0a64f75d9",
+    "supplied_date": "2026-11-28",
+    "source": "参赛者提供的实拍原图",
+    "edited": false
+  },
+  {
+    "attachment_index": 4,
+    "file": "experiment-04-indicator-checkpoint.jpg",
+    "sha256": "4bc70d17aee998e2dd50f49ebc8041b1ffd27ab23fe993c21701ec31b41d1f17",
+    "supplied_date": "2026-11-28",
+    "source": "参赛者提供的实拍原图",
+    "edited": false
+  }
+]

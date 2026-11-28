@@ -5,13 +5,18 @@
   "slogan": "分组配液、人工确认、图像辅助复核，记录每一管的视觉变色区间",
   "team": {
     "name": "智滴寻终队（拟用名）",
-    "organization": "待填写实际参赛学校",
+    "organization": "上海交通大学",
     "members": [
-      {"name": "待填写", "role": "建议分工：实验设计、试剂配制与终点参照验证"},
-      {"name": "待填写", "role": "建议分工：WorkBuddy专家、MCP与设备控制"},
-      {"name": "待填写", "role": "建议分工：图像采集、ResNet18复核与材料整理"}
+      {
+        "name": "韩郡琦",
+        "role": "参赛成员"
+      },
+      {
+        "name": "黄奕涵",
+        "role": "参赛成员"
+      }
     ],
-    "advisor": "待填写实际指导老师"
+    "advisor": "宋朝宇、宰建陶"
   },
   "summary": "以MLabs工作站完成十管等量Fe与梯度EDTA配液，在洗针后等待人工添加指示剂，结合既有ResNet18与人工复核判断视觉变色区间。WorkBuddy专家协调实验，Python MCP提供规划、软件演练与图片分析，分阶段CLI负责实体执行。",
   "category": "分析化学",
@@ -34,13 +39,18 @@
     "entry_command": "python mcp/src/server.py"
   },
   "cover": "assets/cover.svg",
-  "screenshots": [],
+  "screenshots": [
+    "assets/photos/experiment-01-color-gradient.jpg",
+    "assets/photos/experiment-02-workstation.jpg",
+    "assets/photos/experiment-03-roi-capture.jpg",
+    "assets/photos/experiment-04-indicator-checkpoint.jpg"
+  ],
   "demo_video": "",
   "license": "See LICENSE and NOTICE.md",
   "submit_tag": "submit-v1.0",
   "submission_status": {
-    "team_metadata": "awaiting user details",
-    "real_experiment_screenshots_video": "not supplied",
+    "team_metadata": "school, members and advisors supplied; team name remains proposed",
+    "real_experiment_screenshots_video": "4 original photos supplied; video not supplied",
     "hardware_validation": "not performed during repository preparation"
   }
 }
